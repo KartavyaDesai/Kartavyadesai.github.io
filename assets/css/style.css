@@ -1,0 +1,504 @@
+:root {
+  --paper: #faf9f6;
+  --ink: #1f1f1f;
+  --muted: #6d6d6d;
+
+  --highlight-yellow: rgba(255, 230, 120, 0.8);
+  --highlight-green: rgba(160, 236, 190, 0.75);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.page {
+  max-width: 720px;
+  margin: 48px auto;
+  padding: 0 20px;
+}
+
+/* ---------------- Hero ---------------- */
+
+.hero h1 {
+  font-family: "Fraunces", serif;
+  font-size: 2.8rem;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  color: var(--muted);
+  margin-bottom: 26px;
+}
+
+/* ---------------- Navigation ---------------- */
+
+.nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 44px;
+}
+
+.nav a {
+  font-size: 0.9rem;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.nav a:hover {
+  border-color: var(--ink);
+}
+
+/* ---------------- Sections ---------------- */
+
+section {
+  margin-bottom: 46px;
+}
+
+h2 {
+  font-family: "Fraunces", serif;
+  font-size: 1.6rem;
+  margin-bottom: 14px;
+}
+
+p, li {
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+/* ---------------- Robust Text Highlights ---------------- */
+/* Gradient-based marker style (responsive & multiline-safe) */
+
+.highlight {
+  background: linear-gradient(
+    transparent 62%,
+    var(--highlight-yellow) 62%
+  );
+  padding: 0 0.1em;
+  box-decoration-break: clone;
+}
+
+.highlight-green {
+  background: linear-gradient(
+    transparent 60%,
+    var(--highlight-green) 60%
+  );
+  padding: 0 0.1em;
+  box-decoration-break: clone;
+}
+
+/* ---------------- Experience ---------------- */
+
+.item {
+  margin-bottom: 22px;
+}
+
+.item h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.meta {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+/* ---------------- Projects ---------------- */
+
+.project {
+  padding: 18px 0 22px;
+  border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+
+.project:last-child {
+  border-bottom: none;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.project-header h3 {
+  font-size: 1.15rem;
+  margin: 0;
+}
+
+.project-tag {
+  font-size: 0.7rem;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(0,0,0,0.05);
+  color: var(--muted);
+}
+
+.project-problem {
+  margin: 10px 0 6px;
+  font-size: 0.9rem;
+}
+
+.project-desc {
+  margin: 0 0 10px;
+  color: var(--muted);
+}
+
+.project-meta {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.project-meta li {
+  margin-bottom: 3px;
+}
+
+.project-links a {
+  margin-right: 14px;
+  font-size: 0.85rem;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.project-links a:hover {
+  border-color: var(--ink);
+}
+
+/* ---------------- Lists & Footer ---------------- */
+
+.list {
+  padding-left: 16px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+footer {
+  margin-top: 60px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* ---------------- Responsive ---------------- */
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
+
+/* =====================================================================
+   Additions for the JSON-driven / multilingual refactor.
+   Everything above this line is the original stylesheet, unchanged.
+   ===================================================================== */
+
+/* Avoid a flash of empty sections: content is revealed once rendered. */
+.page { min-height: 100vh; }
+body:not(.ready) .page { opacity: 0; }
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---------------- Language toggle ---------------- */
+
+.lang-toggle {
+  display: flex;
+  justify-content: flex-end;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.lang-toggle button,
+.linkish {
+  font: inherit;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  padding: 0;
+  cursor: pointer;
+}
+
+.lang-toggle button:hover,
+.linkish:hover { color: var(--ink); border-color: var(--ink); }
+
+.lang-toggle button[aria-pressed="true"] { color: var(--ink); border-color: var(--ink); cursor: default; }
+
+/* ---------------- Reading & writing list ---------------- */
+
+.sub-heading {
+  font-size: 1.05rem;
+  margin: 22px 0 6px;
+}
+
+.reading-list a { color: var(--ink); }
+
+.explore {
+  margin: 8px 0 0;
+  font-size: 0.85rem;
+}
+
+.explore a {
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.explore a:hover { color: var(--ink); border-color: var(--ink); }
+
+.project-image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 10px 0 0;
+}
+
+/* ---------------- Footer & portal ---------------- */
+
+footer { position: relative; }
+
+.footer-row {
+  display: flex;
+  gap: 14px;
+  min-height: 26px;
+  align-items: baseline; /* the doorway stands on the same baseline as the text */
+}
+
+/* A tiny magic doorway: arched frame, swirling light inside, a threshold stone below. */
+.portal {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  width: 15px;
+  height: 20px;
+  opacity: 0.85;
+  transition: opacity 0.3s, filter 0.4s;
+}
+
+.portal::after {
+  content: "";
+  position: absolute;
+  left: -3px;
+  right: -3px;
+  bottom: -2px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--ink);
+}
+
+.portal-door {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  border-radius: 8px 8px 0 0;
+  background: #1b1624;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.6);
+}
+
+.portal-swirl {
+  position: absolute;
+  left: -60%;
+  top: -30%;
+  width: 220%;
+  height: 160%;
+  background: conic-gradient(#ffe678, #a0ecbe, #1b1624 30%, #ffe678 55%, #a0ecbe 78%, #1b1624);
+  filter: blur(1.5px);
+  animation: portal-spin 7s linear infinite;
+}
+
+.portal-swirl--b {
+  opacity: 0.55;
+  mix-blend-mode: screen;
+  background: conic-gradient(#1b1624, #ffe678 20%, #1b1624 45%, #a0ecbe 70%, #1b1624);
+  animation-duration: 4.5s;
+  animation-direction: reverse;
+}
+
+/* glowing heart of the doorway + dark vignette so the swirl looks like depth */
+.portal-door::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: radial-gradient(ellipse at 50% 62%, rgba(255, 255, 255, 0.95) 0 8%, rgba(255, 230, 120, 0.55) 20%, rgba(27, 22, 36, 0) 60%, rgba(27, 22, 36, 0.8) 100%);
+  animation: portal-pulse 2.6s ease-in-out infinite;
+}
+
+.portal-spark {
+  position: absolute;
+  z-index: 3;
+  width: 2px;
+  height: 2px;
+  background: #fff;
+  opacity: 0;
+  animation: portal-twinkle 2.2s ease-in-out infinite;
+}
+.portal-spark:nth-child(3) { left: 2px; top: 5px; animation-delay: 0s; }
+.portal-spark:nth-child(4) { left: 8px; top: 8px; animation-delay: 0.8s; }
+.portal-spark:nth-child(5) { left: 5px; top: 12px; animation-delay: 1.5s; }
+
+.portal:hover,
+.portal.is-near { opacity: 1; filter: drop-shadow(0 0 5px rgba(255, 230, 120, 0.95)); }
+.portal:hover .portal-swirl,
+.portal.is-near .portal-swirl { animation-duration: 2.2s; }
+.portal:hover .portal-swirl--b,
+.portal.is-near .portal-swirl--b { animation-duration: 1.5s; }
+.portal:hover .portal-door::before,
+.portal.is-near .portal-door::before { animation-duration: 1.1s; }
+
+.portal.is-warp { filter: drop-shadow(0 0 10px #fff) brightness(1.6); transition: filter 0.2s; }
+.portal.is-warp .portal-swirl { animation-duration: 0.5s; }
+.portal.is-warp .portal-swirl--b { animation-duration: 0.35s; }
+
+.portal-hint {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  margin-top: 8px;
+  font-size: 0.78rem;
+  opacity: 0;
+  transform: translateY(-2px);
+  transition: opacity 0.3s, transform 0.3s;
+  pointer-events: none;
+}
+
+.portal.is-near ~ .portal-hint:not([hidden]),
+.portal:hover ~ .portal-hint:not([hidden]) { opacity: 1; transform: none; }
+.portal.is-warp ~ .portal-hint { opacity: 0; }
+
+@keyframes portal-spin { to { transform: rotate(360deg); } }
+@keyframes portal-pulse { 50% { opacity: 0.65; } }
+@keyframes portal-twinkle { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+
+/* ---------------- Pixel fox ---------------- */
+/* Sprite sheet: 15 frames of 32×32 px, shown at --s× with crisp pixels. */
+
+body { position: relative; }
+
+.pet {
+  --s: 2;
+  --ink-brown: #3a2318;
+  position: fixed;
+  left: 0;
+  bottom: 0; /* sprite frames are bottom-aligned, so the paws sit on the very edge */
+  width: calc(32px * var(--s));
+  height: calc(32px * var(--s));
+  z-index: 5;
+  pointer-events: none; /* clicks always reach the page */
+  opacity: 0;
+  transition: opacity 0.6s;
+}
+
+.pet.is-on { opacity: 1; }
+
+/* narrow screens: rest at the end of the page, in reserved space */
+.pet--doc { position: absolute; }
+/* the page's own bottom margin would leave a gap under the fox, so swap it for padding */
+.has-fox-room .page { margin-bottom: 0; padding-bottom: 72px; }
+
+.fox-flip { width: 100%; height: 100%; transform: scaleX(var(--dir, 1)); }
+
+.fox-sprite {
+  width: 100%;
+  height: 100%;
+  background: url("../images/fox.png") no-repeat;
+  background-size: calc(480px * var(--s)) calc(32px * var(--s));
+  background-position: calc(var(--f, 0) * -32px * var(--s)) 0;
+  image-rendering: pixelated;
+}
+
+.pet.react .fox-sprite { animation: fox-hop 0.45s steps(4) 1; }
+@keyframes fox-hop { 50% { transform: translateY(-10px); } }
+
+.fox-bubble {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  width: max-content;
+  max-width: 220px;
+  margin-bottom: 8px;
+  padding: 5px 8px;
+  background: var(--paper);
+  border: 2px solid var(--ink-brown);
+  color: var(--ink);
+  font-size: 0.72rem;
+  line-height: 1.35;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+
+.fox-bubble.is-on { opacity: 1; }
+.fox-bubble.has-form { pointer-events: auto; }
+.fox-bubble.think { color: var(--muted); letter-spacing: 2px; }
+
+/* pixel-square notch pointing at the fox */
+.fox-bubble::after {
+  content: "";
+  position: absolute;
+  left: var(--tail, 14px);
+  bottom: -6px;
+  width: 4px;
+  height: 4px;
+  background: var(--ink-brown);
+}
+
+.fox-form { display: none; gap: 4px; margin-top: 6px; }
+.fox-bubble.has-form .fox-form { display: flex; }
+
+.fox-form input,
+.fox-form button {
+  font: inherit;
+  color: var(--ink-brown);
+  border: 2px solid var(--ink-brown);
+  border-radius: 0;
+  padding: 2px 5px;
+}
+
+.fox-form input { width: 100px; background: #fff; min-width: 0; }
+.fox-form button { background: #e8702a; cursor: pointer; }
+
+/* tiny pixel "Z" (3×5 pixels at 2px each) */
+.fox-z {
+  position: absolute;
+  right: 2px;
+  top: -4px;
+  width: 2px;
+  height: 2px;
+  background: var(--ink-brown);
+  box-shadow: 2px 0 var(--ink-brown), 4px 0 var(--ink-brown), 4px 2px var(--ink-brown), 2px 4px var(--ink-brown),
+    0 6px var(--ink-brown), 0 8px var(--ink-brown), 2px 8px var(--ink-brown), 4px 8px var(--ink-brown);
+  opacity: 0;
+}
+
+.pet[data-state="sleep"] .fox-z { animation: fox-z 3s steps(6) infinite; }
+@keyframes fox-z { 0% { opacity: 0; transform: translate(0, 4px); } 30%, 70% { opacity: 1; } 100% { opacity: 0; transform: translate(4px, -10px); } }
+
+/* ---------------- Reduced motion ---------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .pet, .pet * { animation: none !important; transition: none !important; }
+  .portal, .portal * { animation: none !important; transition: none !important; }
+}

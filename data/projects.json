@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "name": "Student Assist",
+      "tag": "LLM · NLP",
+      "summary": {
+        "en": "Built an AI-powered student assistant for contextual academic support using {g|NLP and LLM-based interactions}.",
+        "de": "Entwicklung eines KI-gestützten Studienassistenten für kontextbezogene akademische Unterstützung mit {g|NLP und LLM-basierten Interaktionen}."
+      },
+      "focus": "NLP, LLM, conversational AI",
+      "stack": "Python · AI/ML",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/KartavyaDesai/Student-Assist"
+        }
+      ]
+    },
+    {
+      "name": "Skin Cancer Detection",
+      "tag": "Computer Vision",
+      "summary": {
+        "en": "Developed a CNN-based image classification model to detect skin cancer patterns from {g|dermatological images}.",
+        "de": "Entwicklung eines CNN-basierten Bildklassifikationsmodells, das Hautkrebsmuster in {g|dermatologischen Bildern} erkennt."
+      },
+      "focus": "Deep Learning, image classification",
+      "stack": "Python · CNN · TensorFlow",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/KartavyaDesai/Skin-Cancer-Detection-via-Images-Using-CNN"
+        }
+      ]
+    },
+    {
+      "name": "SQL Case Study",
+      "tag": "Data Analysis",
+      "summary": {
+        "en": "Performed business-focused data analysis using {g|SQL} to extract insights and answer real-world analytical questions.",
+        "de": "Geschäftsorientierte Datenanalyse mit {g|SQL}, um Erkenntnisse zu gewinnen und praxisnahe analytische Fragen zu beantworten."
+      },
+      "focus": "SQL, data analysis, business insights",
+      "stack": "SQL",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/KartavyaDesai/SQL-Casestudy"
+        }
+      ]
+    },
+    {
+      "name": "Telecom Customer Churn Prediction",
+      "tag": "Machine Learning",
+      "summary": {
+        "en": "Built a machine learning pipeline to predict customer churn using {g|customer and service data}.",
+        "de": "Aufbau einer Machine-Learning-Pipeline zur Vorhersage von Kundenabwanderung auf Basis von {g|Kunden- und Servicedaten}."
+      },
+      "focus": "Classification, predictive analytics",
+      "stack": "Python · Scikit-learn · Pandas",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/KartavyaDesai/Telecom-Customer-Churn-Prediction"
+        }
+      ]
+    }
+  ]
+}

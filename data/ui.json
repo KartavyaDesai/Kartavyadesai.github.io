@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "title": "Kartavya Desai",
+    "completeTitle": {
+      "en": "What I Read & Write · Kartavya Desai",
+      "de": "Was ich lese & schreibe · Kartavya Desai"
+    }
+  },
+  "nav": {
+    "about": {
+      "en": "About",
+      "de": "Über mich"
+    },
+    "experience": {
+      "en": "Experience",
+      "de": "Erfahrung"
+    },
+    "projects": {
+      "en": "Projects",
+      "de": "Projekte"
+    },
+    "reading": {
+      "en": "What I Read/Write",
+      "de": "Was ich lese/schreibe"
+    },
+    "connect": {
+      "en": "Connect",
+      "de": "Kontakt"
+    }
+  },
+  "navLabel": {
+    "en": "Main navigation",
+    "de": "Hauptnavigation"
+  },
+  "sections": {
+    "about": {
+      "en": "About",
+      "de": "Über mich"
+    },
+    "experience": {
+      "en": "Experience",
+      "de": "Erfahrung"
+    },
+    "skills": {
+      "en": "Skills and Technologies",
+      "de": "Fähigkeiten und Technologien"
+    },
+    "projects": {
+      "en": "Selected Projects",
+      "de": "Ausgewählte Projekte"
+    },
+    "reading": {
+      "en": "What I Read & Write",
+      "de": "Was ich lese & schreibe"
+    },
+    "connect": {
+      "en": "Connect",
+      "de": "Kontakt"
+    }
+  },
+  "labels": {
+    "focus": {
+      "en": "Focus:",
+      "de": "Schwerpunkt:"
+    },
+    "stack": "Stack:",
+    "exploreAll": {
+      "en": "Explore everything →",
+      "de": "Alles entdecken →"
+    },
+    "backHome": {
+      "en": "← Back to home",
+      "de": "← Zurück zur Startseite"
+    },
+    "empty": {
+      "en": "Nothing here yet.",
+      "de": "Hier ist noch nichts."
+    },
+    "loadError": {
+      "en": "Content could not be loaded. Please refresh the page.",
+      "de": "Inhalte konnten nicht geladen werden. Bitte Seite neu laden."
+    }
+  },
+  "completePage": {
+    "title": {
+      "en": "What I Read & Write",
+      "de": "Was ich lese & schreibe"
+    },
+    "subtitle": {
+      "en": "Everything I read and write.",
+      "de": "Alles, was ich lese und schreibe."
+    }
+  },
+  "lang": {
+    "label": {
+      "en": "Language",
+      "de": "Sprache"
+    }
+  },
+  "footer": "© Kartavya Desai",
+  "pet": {
+    "intro": {
+      "en": "Oh! You can see me? I don't think we've been introduced.",
+      "de": "Oh! Du kannst mich sehen? Ich glaube, wir wurden uns noch nicht vorgestellt."
+    },
+    "namePlaceholder": {
+      "en": "Give me a name…",
+      "de": "Gib mir einen Namen…"
+    },
+    "nameLabel": {
+      "en": "Give the fox a name",
+      "de": "Dem Fuchs einen Namen geben"
+    },
+    "nameOk": "OK",
+    "named": {
+      "en": "{name}. I like it.",
+      "de": "{name}. Gefällt mir."
+    },
+    "walk": {
+      "en": [
+        "Just exploring...",
+        "Found anything interesting yet?"
+      ],
+      "de": [
+        "Ich schau mich nur um...",
+        "Schon etwas Interessantes gefunden?"
+      ]
+    },
+    "think": {
+      "en": [
+        "Hmm. Interesting.",
+        "Another rabbit hole?"
+      ],
+      "de": [
+        "Hmm. Interessant.",
+        "Schon wieder ein Kaninchenbau?"
+      ]
+    },
+    "work": {
+      "en": [
+        "Taking notes."
+      ],
+      "de": [
+        "Ich mache mir Notizen."
+      ]
+    },
+    "sleep": {
+      "en": [
+        "I think I need a little break."
+      ],
+      "de": [
+        "Ich glaube, ich brauche eine kleine Pause."
+      ]
+    },
+    "wake": {
+      "en": [
+        "Back to investigating!"
+      ],
+      "de": [
+        "Zurück an die Ermittlungen!"
+      ]
+    },
+    "click": {
+      "en": [
+        "Found anything interesting yet?",
+        "Another rabbit hole?",
+        "Hmm. Interesting."
+      ],
+      "de": [
+        "Schon etwas Interessantes gefunden?",
+        "Schon wieder ein Kaninchenbau?",
+        "Hmm. Interessant."
+      ]
+    },
+    "clickNamed": {
+      "en": [
+        "I'm {name}, remember?",
+        "{name} is on the case.",
+        "Found anything interesting yet?"
+      ],
+      "de": [
+        "Ich bin {name}, weißt du noch?",
+        "{name} ist dran.",
+        "Schon etwas Interessantes gefunden?"
+      ]
+    }
+  },
+  "portal": {
+    "label": {
+      "en": "A tiny portal to a random article (opens in a new tab)",
+      "de": "Ein kleines Portal zu einem zufälligen Artikel (öffnet in neuem Tab)"
+    },
+    "hint": {
+      "en": "Curiosity has consequences. Take a chance?",
+      "de": "Neugier hat Konsequenzen. Traust du dich?"
+    }
+  }
+}

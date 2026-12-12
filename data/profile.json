@@ -1,0 +1,32 @@
+{
+  "name": "Kartavya Desai",
+  "subtitle": {
+    "en": "A curious, {g|code-loving xenophile }building meaningful, scalable systems",
+    "de": "Ein neugieriger, {g|codeverliebter Xenophiler}, der sinnvolle, skalierbare Systeme baut"
+  },
+  "about": {
+    "en": [
+      "I’m an experience-driven learner focused on creating meaningful value in every project I work on. Over time, I’ve grown deeply interested in {g|building scalable systems} and writing clean, thoughtful software. Outside of work, Passionate about fostering connections {g|across cultures} through meaningful interactions."
+    ],
+    "de": [
+      "Ich bin ein erfahrungsgetriebener Lerner und möchte in jedem Projekt, an dem ich arbeite, echten Mehrwert schaffen. Mit der Zeit hat mich besonders das {g|Entwickeln skalierbarer Systeme} und das Schreiben von sauberer, durchdachter Software begeistert. Außerhalb der Arbeit liegt mir am Herzen, durch bedeutungsvolle Begegnungen Verbindungen {g|über Kulturen hinweg} zu fördern."
+    ]
+  },
+  "skills": [
+    "LLM",
+    "LangChain",
+    "LangGraph",
+    "Python",
+    "DSA",
+    "AI",
+    "Deep Learning",
+    "AWS",
+    "Critical Thinking",
+    "Project Management",
+    "Problem Solving"
+  ],
+  "connect": {
+    "en": "Reach me via [email](mailto:kartavyadesai555@gmail.com), [GitHub](https://github.com/KartavyaDesai) or [LinkedIn](https://www.linkedin.com/in/kartavyadesai).",
+    "de": "Erreichbar per [E-Mail](mailto:kartavyadesai555@gmail.com), [GitHub](https://github.com/KartavyaDesai) oder [LinkedIn](https://www.linkedin.com/in/kartavyadesai)."
+  }
+}

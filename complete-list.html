@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Kartavya Desai</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Fraunces:wght@500;600&display=swap"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="assets/css/style.css" />
+        <script type="module" src="assets/js/app.js"></script>
+        <noscript><style>body .page { opacity: 1 !important; }</style></noscript>
+    </head>
+    <body data-page="complete">
+        <main class="page">
+            <div class="lang-toggle" id="lang-toggle" role="group"></div>
+
+            <header class="hero">
+                <h1 data-render="title"></h1>
+                <p class="subtitle" data-render="subtitle"></p>
+                <nav class="nav" id="nav"></nav>
+            </header>
+
+            <section id="reading" data-render="list-reading"></section>
+
+            <footer id="footer">
+                <div class="footer-row"><span data-render="footer"></span></div>
+            </footer>
+            <noscript><p class="muted">This site needs JavaScript to display its content.</p></noscript>
+        </main>
+    </body>
+</html>

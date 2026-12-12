@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "role": "Software Developer",
+      "org": "Odoo",
+      "period": {
+        "en": "Present",
+        "de": "Heute"
+      },
+      "summary": {
+        "en": "Worked closely with clients and stakeholders to translate business needs into reliable Odoo solutions, maintaining clear communication throughout the project lifecycle. Delivered features and enhancements on time by planning effectively, coordinating with teams, and proactively unblocking issues. Regularly conducted peer code reviews to ensure {g|clean, consistent, and production-ready code}.",
+        "de": "Enge Zusammenarbeit mit Kunden und Stakeholdern, um geschäftliche Anforderungen in zuverlässige Odoo-Lösungen zu übersetzen – mit klarer Kommunikation über den gesamten Projektverlauf. Funktionen und Erweiterungen wurden termingerecht geliefert, durch gute Planung, Abstimmung mit den Teams und vorausschauendes Beseitigen von Blockaden. Regelmäßige Code-Reviews unter Kollegen sorgten für {g|sauberen, konsistenten und produktionsreifen Code}."
+      }
+    },
+    {
+      "role": "AI Research Intern",
+      "org": "Indian Institute of Technology (IIT)",
+      "period": "2024",
+      "summary": {
+        "en": "Designed and implemented a robust framework for {g|multi-label classification on imbalanced datasets}. Led the project end-to-end—from dataset construction and experimentation to model evaluation— while collaborating in a research-driven environment that strengthened both technical depth and analytical thinking.",
+        "de": "Entwurf und Umsetzung eines robusten Frameworks für {g|Multi-Label-Klassifikation auf unausgewogenen Datensätzen}. Leitung des Projekts von Anfang bis Ende – vom Aufbau des Datensatzes über Experimente bis zur Modellbewertung – in einem forschungsorientierten Umfeld, das sowohl die technische Tiefe als auch das analytische Denken gestärkt hat."
+      }
+    },
+    {
+      "role": "Data Analyst Intern",
+      "org": "Prompt Softech",
+      "period": "2023",
+      "summary": {
+        "en": "Built Python-based data exploration and preprocessing pipelines to analyze diverse datasets. Applied visualization and analytical libraries to uncover patterns and present {g|actionable insights} through clear data stories, supporting informed, data-driven decisions.",
+        "de": "Aufbau Python-basierter Pipelines zur Datenexploration und -vorverarbeitung für unterschiedliche Datensätze. Mit Visualisierungs- und Analysebibliotheken Muster aufgedeckt und {g|umsetzbare Erkenntnisse} in klaren Datengeschichten präsentiert, um fundierte, datengestützte Entscheidungen zu unterstützen."
+      }
+    }
+  ]
+}

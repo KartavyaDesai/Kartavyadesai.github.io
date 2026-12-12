@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "title": "Why Do 87% of Data Science Projects Fail?",
+      "url": "https://user5724987.medium.com/why-do-87-of-data-science-projects-fail-and-are-we-sure-that-it-is-true-fe8b5ba1404c"
+    },
+    {
+      "title": "Machine Learning: The High-Interest Credit Card of Technical Debt",
+      "url": "https://research.google/pubs/machine-learning-the-high-interest-credit-card-of-technical-debt/?hl=ko"
+    },
+    {
+      "title": "Three Principles for Designing ML-Powered Products",
+      "url": "https://spotify.design/article/three-principles-for-designing-ml-powered-products"
+    },
+    {
+      "title": "Software 2.0",
+      "url": "https://karpathy.medium.com/software-2-0-a64152b37c35"
+    },
+    {
+      "title": "Attention Is All You Need",
+      "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "title": "Accelerating Video Quality Control at Netflix with Pixel Error Detection",
+      "url": "https://netflixtechblog.com/accelerating-video-quality-control-at-netflix-with-pixel-error-detection-47ef7af7ca2e"
+    },
+    {
+      "title": "LLMs for Dummies: Essential Terms & Concepts",
+      "url": "https://www.linkedin.com/pulse/llm-dummies-essential-terms-concepts-explained-kartavya-desai-wlzbf/"
+    },
+    {
+      "title": "The Data Revolution: Transforming Decision-Making in Business",
+      "url": "https://www.linkedin.com/pulse/data-revolution-transforming-decision-making-business-kartavya-desai-c1mof/"
+    },
+    {
+      "title": "Navigating Data Ethics: 5 Principles for Ethical AI",
+      "url": "https://www.linkedin.com/pulse/navigating-data-ethics-5-key-principles-ethical-business-desai-qsyvf/"
+    },
+    {
+      "title": "Thinking with Visual Primitives",
+      "url": "https://github.com/ailuntx/Thinking-with-Visual-Primitives"
+    },
+    {
+      "title": "Distillation Attacks | Anthropic",
+      "url": "https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks"
+    },
+    {
+      "title": "Introduction to Mechanistic Interpretability",
+      "url": "https://blog.bluedot.org/p/introduction-to-mechanistic-interpretability"
+    },
+    {
+      "title": "How We Detect Frontier Model Misalignment",
+      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment/"
+    },
+    {
+      "title": "Jailbreaking Vision-Language Models Through the Visual Modality",
+      "url": "https://proceedings.mlr.press/v306/azulay26a.html"
+    }
+  ]
+}
